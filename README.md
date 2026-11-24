@@ -1,77 +1,41 @@
-<div id="header" align="center">
+# Edgar Benedetto
 
-   <img src="https://media4.giphy.com/media/fwbzI2kV3Qrlpkh59e/giphy.gif?cid=ecf05e470y1t1jf2kh4sm6p7c05f37peyx4fd0zufb4gctxd&rid=giphy.gif&ct=s" width="300"/>
-  <div id="badges">
-    <a href="https://www.linkedin.com/in/edgar-josu%C3%A9-benedetto-godoy-5b35b695/">
-      <img src="https://img.shields.io/badge/LinkedIn-purple?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-  </div>
-  <a href="https://www.facebook.com/edgar.benedettogodoy/">
-    <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"/>
-  </a>
-  <a href="https://www.youtube.com/channel/UCHEi2zZuvTBXJj51q3mmY6A">
-    <img src="https://img.shields.io/badge/Youtube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
-  </a>
-  
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=benedetto597&style=flat-square&color=blue" alt=""/>
-  <br/>
-</div>
+**Data Engineer & Full Stack Developer** · 5+ years · Honduras (UTC−6) · Open to remote roles<br>
+Spanish (native) · English (B2)
 
----
-<div id="header" align="center">
-   
-### :hammer_and_wrench: Languages and Tools :
+I build data pipelines, backend services and the web apps on top of them for regulated industries: banking and pharmaceutical retail.
+Day to day I work with Python, SQL Server, Java Spring Boot, FastAPI and Power BI, on Azure and AWS.
 
-<div>
-  
-   <!-- DB -->
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" title="SQLServer"  alt="SQLServer" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL"  alt="PostgreSQL" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-   
-   <!-- LENGUAGES -->
-   <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="40" height="40"/>
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/php/php-original.svg" title="PHP" alt="PHP" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/markdown/markdown-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/docker/docker-original-wordmark.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
-   
-   <!-- TOOLS -->
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/jupyter/jupyter-original-wordmark.svg" title="Jupyter" alt="Jupyter" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/angularjs/angularjs-original.svg" title="Angular" alt="Angular" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/vuejs/vuejs-original-wordmark.svg" title="VueJs" alt="VueJs" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/jquery/jquery-original-wordmark.svg" title="Jquery"  alt="Jquery" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/backbonejs/backbonejs-original-wordmark.svg" title="BackboneJs"  alt="BackboneJs" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-   <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/bootstrap/bootstrap-original.svg" title="Bootstrap" alt="Bootstrap" width="40" height="40"/>&nbsp;
-   <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Edgar_Benedetto-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edgar-josu%C3%A9-benedetto-godoy-5b35b695/)
+[![YouTube](https://img.shields.io/badge/YouTube-BSCode-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@bscode9711)
 
----
+## What I've delivered
 
-### :fire: My Stats :
-  
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=benedetto597&layout=compact&theme=dark&hide_border=true&langs_count=10)](https://github.com/anuraghazra/github-readme-stats)
+- **Banking microservices (BAC Latam, 2022–2025).** Java Spring Boot services for the online banking platform, layered with DTOs, secured with Spring Security (BCrypt, role-based access). I coordinated zero-downtime releases with rollback plans under 5 minutes.
+- **Observability (BAC Latam).** Power BI telemetry dashboards on SQL Server that let infrastructure teams spot P95/P99 latency regressions in under 5 minutes. Metrics shipped to Azure Application Insights and AWS CloudWatch (boto3).
+- **SQL performance (Ficohsa, 2021–2022).** Rewrote analytical T-SQL over multi-million-row collections tables; operational reports went from 40 minutes to seconds.
+- **Data pipeline technical assessment (pharmaceutical retail, 2026).** Python + SQLAlchemy pipeline that consolidates 95,400+ purchase-order records from SQL Server and partitioned CSV files with 0 duplicates in the target, scored 9.2/10 in the audit. Incremental loads with an 18-month lookback window and UPSERT cut processing time by about 80% compared with full refreshes.
 
+## Stack
 
-<!-- [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=benedetto597&theme=dark&hide_border=true&fire=BA060F&sideLabels=CEC9C9)](https://git.io/streak-stats)
+| Area | Tools |
+|---|---|
+| Data | Python, Pandas, SQLAlchemy, Alembic, SQL Server / T-SQL, Oracle PL/SQL, PostgreSQL, MySQL, SSIS, Pentaho, Power BI (DAX) |
+| Backend | FastAPI, Java, Spring Boot, Spring Security, REST APIs, Pytest |
+| Cloud | AWS (S3, CloudWatch), Azure (ADLS Gen2, Application Insights) |
+| Practices | Dimensional modeling, Git Flow, Scrum, production release management, secure coding (OWASP) |
 
-[![Ashutosh's github activity graph](https://activity-graph.herokuapp.com/graph?username=benedetto597&theme=react-dark&hide_border=true&color=CEC9C9&line=BA060F&point=F1E05A)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
+## Featured projects
 
+| Project | What it shows | Stack |
+|---|---|---|
+| [sql-data-warehouse-etl](https://github.com/benedetto597/sql-data-warehouse-etl) | Three warehouse builds from OLTP to reports: star and snowflake models, SSIS and Pentaho ETL, 10 business questions answered with drill-down reports. | SQL Server, Oracle PL/SQL, SSIS, Pentaho |
+| [organizador-de-archivos](https://github.com/benedetto597/organizador-de-archivos) | Safe-by-default CLI: plans every move in a CSV before touching files, detects byte- and pixel-level duplicates, quarantines instead of deleting. Measured on 57,701 files / 280 GB; 213 tests. | Python, Pillow |
+| [SpringBoot-ProductByDepartment](https://github.com/benedetto597/SpringBoot-ProductByDepartment) | Layered Spring Boot web app with login, encrypted passwords, category and product CRUD and JSON endpoints. | Java, Spring Boot, Spring Security, MySQL, Vue |
+| [camera-rescue](https://github.com/benedetto597/camera-rescue) | Android app that diagnoses camera sensors on-device and routes around a failed module; signed APKs released by GitHub Actions. | Java, Android Camera2, GitHub Actions |
+| [raffle-manager-tickets](https://github.com/benedetto597/raffle-manager-tickets) | Live charity raffle: atomic ticket assignment, WhatsApp confirmation, PIN-protected admin panel, all data access through Postgres RPC functions. | JavaScript, Supabase, Vercel |
+<!-- TODO: add the data-engineering portfolio repo (Farmacias del Ahorro assessment) and bscode-gift-kit once they are published. -->
 
-</div>
+## BSCode
 
-
-
-
-
-
+[BSCode](https://www.youtube.com/@bscode9711) is relaunching in 2026 with animated explainers on data engineering, backend and algorithms (Spanish, with English subtitles). Each new video will link to its code on this profile.
