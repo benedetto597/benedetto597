@@ -35,7 +35,7 @@ Day to day I work with Python, SQL Server, Java Spring Boot, FastAPI and Power B
 | [SpringBoot-ProductByDepartment](https://github.com/benedetto597/SpringBoot-ProductByDepartment) | Layered Spring Boot web app with login, encrypted passwords, category and product CRUD and JSON endpoints. | Java, Spring Boot, Spring Security, MySQL, Vue |
 | [camera-rescue](https://github.com/benedetto597/camera-rescue) | Android app that diagnoses camera sensors on-device and routes around a failed module; signed APKs released by GitHub Actions. | Java, Android Camera2, GitHub Actions |
 | [raffle-manager-tickets](https://github.com/benedetto597/raffle-manager-tickets) | Live charity raffle: atomic ticket assignment, WhatsApp confirmation, PIN-protected admin panel, all data access through Postgres RPC functions. | JavaScript, Supabase, Vercel |
-<!-- TODO: add bscode-gift-kit once it is published. -->
+| [bscode-gift-kit](https://github.com/benedetto597/bscode-gift-kit) | Self-hostable Christmas gift page (snow globe, tree of memories, letter): validated JSON config, Spanish/English, tests and GitHub Pages deploy through Actions. | Preact, Node, GitHub Actions |
 
 ## BSCode
 
