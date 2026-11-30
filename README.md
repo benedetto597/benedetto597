@@ -1,6 +1,6 @@
 # Edgar Benedetto
 
-**Data Engineer & Full Stack Developer** · 5+ years · Honduras (UTC−6) · Open to remote roles<br>
+**Data Engineer & Full Stack Developer** · 5+ years of experience · Honduras (UTC−6) · Open to remote roles<br>
 Spanish (native) · English (B2)
 
 I build data pipelines, backend services and the web apps on top of them for regulated industries: banking and pharmaceutical retail.
