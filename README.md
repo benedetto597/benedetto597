@@ -14,7 +14,7 @@ Day to day I work with Python, SQL Server, Java Spring Boot, FastAPI and Power B
 - **Banking microservices (BAC Latam, 2022–2025).** Java Spring Boot services for the online banking platform, layered with DTOs, secured with Spring Security (BCrypt, role-based access). I coordinated zero-downtime releases with rollback plans under 5 minutes.
 - **Observability (BAC Latam).** Power BI telemetry dashboards on SQL Server that let infrastructure teams spot P95/P99 latency regressions in under 5 minutes. Metrics shipped to Azure Application Insights and AWS CloudWatch (boto3).
 - **SQL performance (Ficohsa, 2021–2022).** Rewrote analytical T-SQL over multi-million-row collections tables; operational reports went from 40 minutes to seconds.
-- **Data pipeline technical assessment (pharmaceutical retail, 2026, [code](https://github.com/benedetto597/multi-source-orders-etl)).** Python + SQLAlchemy pipeline that consolidates 95,400+ purchase-order records from SQL Server and partitioned CSV files with 0 duplicates in the target, scored 9.2/10 in the audit. Incremental loads with an 18-month lookback window and UPSERT cut processing time by about 80% compared with full refreshes.
+- **Data pipeline technical assessment (pharmaceutical retail, 2026).** Python + SQLAlchemy pipeline that consolidated 95,400+ purchase-order records from SQL Server and partitioned CSV files with 0 duplicates in the target. Incremental loads with an 18-month lookback window and UPSERT cut processing time by about 80% compared with full refreshes; the assessment scored it 9.2/10. The client data is private: [multi-source-orders-etl](https://github.com/benedetto597/multi-source-orders-etl) reproduces the problem with synthetic data.
 
 ## Stack
 
@@ -30,11 +30,13 @@ Day to day I work with Python, SQL Server, Java Spring Boot, FastAPI and Power B
 | Project | What it shows | Stack |
 |---|---|---|
 | [multi-source-orders-etl](https://github.com/benedetto597/multi-source-orders-etl) | ETL that merges a legacy SQL source with schema drift and monthly CSV drops into one deduplicated, validated table; full refresh and incremental watermark + upsert; synthetic data, CI. | Python, Pandas, SQLAlchemy, SQLite |
+| [bscode-trend-radar](https://github.com/benedetto597/bscode-trend-radar) | Medallion warehouse that ingests YouTube, GitHub and vidIQ data into bronze/silver/gold layers, models it with tested dbt SQL on DuckDB and exports scored ideas through a stable SQLite contract; quota ledgers, 30-day retention, CI with a gitleaks scan. | Python, dbt, DuckDB, SQLite, GitHub Actions |
 | [sql-data-warehouse-etl](https://github.com/benedetto597/sql-data-warehouse-etl) | Three warehouse builds from OLTP to reports: star and snowflake models, SSIS and Pentaho ETL, 10 business questions answered with drill-down reports. | SQL Server, Oracle PL/SQL, SSIS, Pentaho |
+| [bscode-studio](https://github.com/benedetto597/bscode-studio) | FastAPI + HTMX service that turns scored ideas into bilingual short videos: serial render job queue, retrying publisher loop to the YouTube Data API, Alembic migrations and architecture decision records. | Python, FastAPI, SQLAlchemy, Alembic, HTMX |
 | [organizador-de-archivos](https://github.com/benedetto597/organizador-de-archivos) | Safe-by-default CLI: plans every move in a CSV before touching files, detects byte- and pixel-level duplicates, quarantines instead of deleting. Measured on 57,701 files / 280 GB; 213 tests. | Python, Pillow |
 | [SpringBoot-ProductByDepartment](https://github.com/benedetto597/SpringBoot-ProductByDepartment) | Layered Spring Boot web app with login, encrypted passwords, category and product CRUD and JSON endpoints. | Java, Spring Boot, Spring Security, MySQL, Vue |
-| [camera-rescue](https://github.com/benedetto597/camera-rescue) | Android app that diagnoses camera sensors on-device and routes around a failed module; signed APKs released by GitHub Actions. | Java, Android Camera2, GitHub Actions |
 | [raffle-manager-tickets](https://github.com/benedetto597/raffle-manager-tickets) | Live charity raffle: atomic ticket assignment, WhatsApp confirmation, PIN-protected admin panel, all data access through Postgres RPC functions. | JavaScript, Supabase, Vercel |
+| [camera-rescue](https://github.com/benedetto597/camera-rescue) | Android app that diagnoses camera sensors on-device and routes around a failed module; signed APKs released by GitHub Actions. | Java, Android Camera2, GitHub Actions |
 | [bscode-gift-kit](https://github.com/benedetto597/bscode-gift-kit) | Self-hostable Christmas gift page (snow globe, tree of memories, letter): validated JSON config, Spanish/English, tests and GitHub Pages deploy through Actions. | Preact, Node, GitHub Actions |
 
 ## BSCode
