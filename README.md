@@ -43,7 +43,7 @@ Architecture: S3 (Parquet) → Airflow → Microsoft Fabric medallion (bronze �
 - Claude Code as daily driver for specs, TDD, code review and scheduled automations.
 - [claude-gemini-mcp](https://github.com/benedetto597/claude-gemini-mcp): MCP server where Claude Code acts as architect and Gemini (Antigravity CLI) as worker in isolated git worktrees, gated by command-based acceptance criteria and a review loop.
 - Data engineering plugin for Claude Code and Codex (MVP, 5 skills) to standardize Fabric notebook development.
-- bscode-studio and bscode-trend-radar use LLM authors with validation and human approval before anything is published.
+- [bscode-studio](https://github.com/benedetto597/bscode-studio) and [bscode-trend-radar](https://github.com/benedetto597/bscode-trend-radar) use LLM authors with validation and human approval before anything is published.
 
 ## Stack
 
@@ -51,23 +51,26 @@ Architecture: S3 (Parquet) → Airflow → Microsoft Fabric medallion (bronze �
 |---|---|
 | Data | Python, PySpark, Spark SQL, Pandas, SQL (T-SQL, PL/SQL, PostgreSQL, MySQL), Delta Lake, dbt, DuckDB, Apache Airflow, Power BI (DAX, Direct Lake, RLS), SSIS, Pentaho |
 | Backend | FastAPI, Pydantic, SQLAlchemy, Alembic, Java Spring Boot, Spring Security, NestJS, REST APIs, Pytest |
+| Frontend | React, Preact, HTMX, JavaScript |
 | Cloud | Microsoft Fabric (Lakehouse, Warehouse, Data Pipelines, notebooks, Environments, deployment pipelines, OneLake), Azure (ADLS Gen2, Key Vault, Application Insights), AWS (S3, CloudWatch), Docker |
 | AI tooling | Claude Code, Codex, Gemini (Antigravity CLI), MCP servers |
 | Practices | Medallion / lakehouse and dimensional modeling, data quality checks and reconciliation, CI/CD, Git Flow, Scrum, secure coding (OWASP) |
 
 ## Featured projects
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [multi-source-orders-etl](https://github.com/benedetto597/multi-source-orders-etl) | ETL that merges a legacy SQL source with schema drift and monthly CSV drops into one deduplicated, validated table; full refresh and incremental watermark + upsert; synthetic data, CI. | Python, Pandas, SQLAlchemy, SQLite |
-| [bscode-trend-radar](https://github.com/benedetto597/bscode-trend-radar) | Medallion warehouse that ingests YouTube, GitHub and vidIQ data into bronze/silver/gold layers, models it with tested dbt SQL on DuckDB and exports scored ideas through a stable SQLite contract; quota ledgers, 30-day retention, CI with a gitleaks scan. | Python, dbt, DuckDB, SQLite, GitHub Actions |
-| [sql-data-warehouse-etl](https://github.com/benedetto597/sql-data-warehouse-etl) | Three warehouse builds from OLTP to reports: star and snowflake models, SSIS and Pentaho ETL, 10 business questions answered with drill-down reports. | SQL Server, Oracle PL/SQL, SSIS, Pentaho |
-| [bscode-studio](https://github.com/benedetto597/bscode-studio) | FastAPI + HTMX service that turns scored ideas into bilingual short videos: serial render job queue, retrying publisher loop to the YouTube Data API, Alembic migrations and architecture decision records. | Python, FastAPI, SQLAlchemy, Alembic, HTMX |
-| [organizador-de-archivos](https://github.com/benedetto597/organizador-de-archivos) | Safe-by-default CLI: plans every move in a CSV before touching files, detects byte- and pixel-level duplicates, quarantines instead of deleting. Measured on 57,701 files / 280 GB; 213 tests. | Python, Pillow |
-| [SpringBoot-ProductByDepartment](https://github.com/benedetto597/SpringBoot-ProductByDepartment) | Layered Spring Boot web app with login, encrypted passwords, category and product CRUD and JSON endpoints. | Java, Spring Boot, Spring Security, MySQL, Vue |
-| [raffle-manager-tickets](https://github.com/benedetto597/raffle-manager-tickets) | Live charity raffle: atomic ticket assignment, WhatsApp confirmation, PIN-protected admin panel, all data access through Postgres RPC functions. | JavaScript, Supabase, Vercel |
-| [camera-rescue](https://github.com/benedetto597/camera-rescue) | Android app that diagnoses camera sensors on-device and routes around a failed module; signed APKs released by GitHub Actions. | Java, Android Camera2, GitHub Actions |
-| [bscode-gift-kit](https://github.com/benedetto597/bscode-gift-kit) | Self-hostable Christmas gift page (snow globe, tree of memories, letter): validated JSON config, Spanish/English, tests and GitHub Pages deploy through Actions. | Preact, Node, GitHub Actions |
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **multi-source-orders-etl** | Python ETL that merges a legacy SQL source with schema drift and monthly CSV drops into one deduplicated, validated table; full refresh and incremental watermark + upsert, synthetic data, CI. | Python, Pandas, SQLAlchemy, SQLite | [GitHub](https://github.com/benedetto597/multi-source-orders-etl) |
+| **bscode-trend-radar** | Medallion warehouse that ingests YouTube, GitHub and vidIQ data into bronze/silver/gold layers, models it with tested dbt SQL on DuckDB and exports scored ideas through a stable SQLite contract; quota ledgers, 30-day retention, CI with a gitleaks scan. | Python, dbt, DuckDB, SQLite, GitHub Actions | [GitHub](https://github.com/benedetto597/bscode-trend-radar) |
+| **sql-data-warehouse-etl** | Three data warehouse builds from OLTP to reports: star and snowflake models, SSIS and Pentaho ETL, and 10 business questions answered with drill-down reports. | SQL Server, Oracle PL/SQL, SSIS, Pentaho | [GitHub](https://github.com/benedetto597/sql-data-warehouse-etl) |
+| **raffle-manager-tickets** | Live charity raffle web app with atomic ticket assignment, WhatsApp confirmation, PIN-protected admin panel, and all data access through Postgres RPC functions. | JavaScript, Supabase, Vercel | [GitHub](https://github.com/benedetto597/raffle-manager-tickets) · [Live demo](https://raffle-manager-tickets.vercel.app) |
+| **bscode-studio** | FastAPI + HTMX service that turns scored ideas into bilingual short videos: serial render job queue, retrying publisher loop to the YouTube Data API, Alembic migrations and architecture decision records. | Python, FastAPI, SQLAlchemy, Alembic, HTMX | [GitHub](https://github.com/benedetto597/bscode-studio) |
+| **claude-gemini-mcp** | MCP server where Claude Code acts as architect and Gemini (Antigravity CLI) implements tasks in isolated git worktrees, gated by command-based acceptance criteria and a review loop. | Python, FastMCP, Git worktrees | [GitHub](https://github.com/benedetto597/claude-gemini-mcp) |
+| **organizador-de-archivos** | Safe-by-default CLI that plans every move in a CSV before touching files, detects byte- and pixel-level duplicates, and quarantines instead of deleting. Measured on 57,701 files / 280 GB; 213 tests. | Python, Pillow | [GitHub](https://github.com/benedetto597/organizador-de-archivos) |
+| **camera-rescue** | Android app that diagnoses camera sensors on-device and routes around a failed module; signed APKs released by GitHub Actions. | Java, Android Camera2, GitHub Actions | [GitHub](https://github.com/benedetto597/camera-rescue) |
+| **amlogic-projector-tuner** | Desktop tray app + CLI that cuts HDMI input lag on Amlogic Android TV projectors over secure ADB wireless debugging. | Python, ADB | [GitHub](https://github.com/benedetto597/amlogic-projector-tuner) |
+| **bscode-gift-kit** | Self-hostable Christmas gift page (snow globe, tree of memories, letter): validated JSON config, Spanish/English support, tests and GitHub Pages deploy through Actions. | TypeScript, Preact, Vite, GitHub Actions | [GitHub](https://github.com/benedetto597/bscode-gift-kit) · [Live demo](https://benedetto597.github.io/bscode-gift-kit/) |
+| **Rendering_Raycasting** | Pseudo-3D raycasting renderer that runs in the browser. | JavaScript, p5.js, Vercel | [GitHub](https://github.com/benedetto597/Rendering_Raycasting) · [Live demo](https://rendering-raycasting.vercel.app) |
 
 ## BSCode
 
