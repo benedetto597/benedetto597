@@ -1,29 +1,59 @@
 # Edgar Benedetto
 
-**Data Engineer & Full Stack Developer** · 5+ years of experience · Honduras (UTC−6) · Open to remote roles<br>
-Spanish (native) · English (B2)
+**Data Engineer & Backend Developer** · Systems Engineer (UNAH) · Honduras (UTC−6) · Open to remote roles<br>
+Spanish (native) · English (B2/C1)
 
-I build data pipelines, backend services and the web apps on top of them for regulated industries: banking and pharmaceutical retail.
-Day to day I work with Python, SQL Server, Java Spring Boot, FastAPI and Power BI, on Azure and AWS.
+I build data platforms and backend services for banking and pharmaceutical retail/distribution, most recently with Microsoft Fabric, PySpark, Delta Lake, Airflow, Python/FastAPI and Power BI.
+I use AI coding agents (Claude Code, Codex, Gemini) daily with tests and review gates.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Edgar_Benedetto-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edgar-josu%C3%A9-benedetto-godoy-5b35b695/)
 [![YouTube](https://img.shields.io/badge/YouTube-BSCode-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@bscode9711)
 
-## What I've delivered
+## Experience
 
-- **Banking microservices (BAC Latam, 2022–2025).** Java Spring Boot services for the online banking platform, layered with DTOs, secured with Spring Security (BCrypt, role-based access). I coordinated zero-downtime releases with rollback plans under 5 minutes.
-- **Observability (BAC Latam).** Power BI telemetry dashboards on SQL Server that let infrastructure teams spot P95/P99 latency regressions in under 5 minutes. Metrics shipped to Azure Application Insights and AWS CloudWatch (boto3).
-- **SQL performance (Ficohsa, 2021–2022).** Rewrote analytical T-SQL over multi-million-row collections tables; operational reports went from 40 minutes to seconds.
-- **Data pipeline technical assessment (pharmaceutical retail, 2026).** Python + SQLAlchemy pipeline that consolidated 95,400+ purchase-order records from SQL Server and partitioned CSV files with 0 duplicates in the target. Incremental loads with an 18-month lookback window and UPSERT cut processing time by about 80% compared with full refreshes; the assessment scored it 9.2/10. The client data is private: [multi-source-orders-etl](https://github.com/benedetto597/multi-source-orders-etl) reproduces the problem with synthetic data.
+### Grupo 3C Honduras / Droguería Proconsumo (Farmacias del Ahorro) · Data Engineer · Feb–Nov 2026
+
+Regional BI team of 23 people handling sales and inventory data from 9 countries (Central America, Mexico, Brazil, Chile).<br>
+Architecture: S3 (Parquet) → Airflow → Microsoft Fabric medallion (bronze → silver → gold per country) → Fabric Warehouse / SQL analytics endpoint → Power BI (Direct Lake) and APIs.
+
+- **Regional sales pipeline.** Split the F16 data engineering capacity's largest consumer into 5 layer-based notebooks with PySpark tuning (shuffle partitions, broadcast joins, repartition/coalesce, V-Order) and Delta maintenance (OPTIMIZE with Z-Order, VACUUM): runtime dropped from 47–62 min to 17–25 min (~60% less), capacity stopped saturating, and sales for 9 countries were ready in Power BI before 8–9 a.m.
+- **Inventory history as daily snapshots.** Replaced a daily full re-read of a 10–15+ GB history with Delta snapshots from current inventory in 5 notebooks, including a PySpark QA notebook (counts, nulls, duplicates, field values) reconciled against source and production: runtime dropped from 1 h 40 min–2 h 30 min to ~45 min (55–70% less).
+- **Source explorer for Airflow.** Built a Python package where a new source (MySQL, PostgreSQL, SQL Server, REST APIs) is configured in JSON and lands as a Delta table in one step, with engine detection, schema inference and a full / incremental / differential load recommendation; used to onboard the MDM and near-real-time sales sources.
+- **Near-real-time sales.** Built an Airflow DAG running every 30 min (incremental extraction → Fabric notebooks to gold in ~3 min end to end → Fabric Warehouse → Power BI and 4 FastAPI endpoints, with Airflow and Fabric email alerts) so managers of 10–30 pharmacies see sales against target.
+- **BI Portal (owner).** Owned a React, NestJS and PostgreSQL app for 50–250 users (targets, sales reps, drivers): fixed Excel bulk loads, user updates and the role model, and added CI/CD.
+- **Team tooling.** Dockerized Airflow (Docker Compose, metadata DB, sample DAGs) for local DAG testing; packaged team libraries as a wheel in Fabric Environments; built an MVP Claude Code / Codex plugin with 5 data engineering skills to standardize notebooks by layer and environment.
+
+### INFATLAN / Banco Atlántida · Backend Developer · Oct–Nov 2025
+
+- Built REST APIs with FastAPI and Pydantic and modeled financial data with SQLAlchemy and Alembic migrations on MySQL.
+
+### BAC Latam · Programmer Analyst / Secure Code Project Lead · 2022–2025
+
+- Built Java Spring Boot microservices for online banking that decoupled legacy Struts/EJB/RMI components over DB2/AS400 data (DAO/DTO).
+- Led secure coding (Spring Security, BCrypt, RBAC, OWASP) with zero-downtime releases and rollback plans under 5 minutes.
+- Built Power BI dashboards on microservice telemetry (Azure Application Insights, AWS CloudWatch via boto3) to track P95/P99 latency.
+
+### Banco Ficohsa · Collections Systems Admin / Jr. Automation Engineer · 2021–2022
+
+- Built a Pandas ETL for tens of thousands of legal collection records, cutting processing from hours of manual work to minutes with 0% load errors.
+- Wrote T-SQL over multi-million-row databases and delivered executive Power BI reporting.
+
+## AI-assisted engineering
+
+- Claude Code as daily driver for specs, TDD, code review and scheduled automations.
+- [claude-gemini-mcp](https://github.com/benedetto597/claude-gemini-mcp): MCP server where Claude Code acts as architect and Gemini (Antigravity CLI) as worker in isolated git worktrees, gated by command-based acceptance criteria and a review loop.
+- Data engineering plugin for Claude Code and Codex (MVP, 5 skills) to standardize Fabric notebook development.
+- bscode-studio and bscode-trend-radar use LLM authors with validation and human approval before anything is published.
 
 ## Stack
 
 | Area | Tools |
 |---|---|
-| Data | Python, Pandas, SQLAlchemy, Alembic, SQL Server / T-SQL, Oracle PL/SQL, PostgreSQL, MySQL, SSIS, Pentaho, Power BI (DAX) |
-| Backend | FastAPI, Java, Spring Boot, Spring Security, REST APIs, Pytest |
-| Cloud | AWS (S3, CloudWatch), Azure (ADLS Gen2, Application Insights) |
-| Practices | Dimensional modeling, Git Flow, Scrum, production release management, secure coding (OWASP) |
+| Data | Python, PySpark, Spark SQL, Pandas, SQL (T-SQL, PL/SQL, PostgreSQL, MySQL), Delta Lake, dbt, DuckDB, Apache Airflow, Power BI (DAX, Direct Lake, RLS), SSIS, Pentaho |
+| Backend | FastAPI, Pydantic, SQLAlchemy, Alembic, Java Spring Boot, Spring Security, NestJS, REST APIs, Pytest |
+| Cloud | Microsoft Fabric (Lakehouse, Warehouse, Data Pipelines, notebooks, Environments, deployment pipelines, OneLake), Azure (ADLS Gen2, Key Vault, Application Insights), AWS (S3, CloudWatch), Docker |
+| AI tooling | Claude Code, Codex, Gemini (Antigravity CLI), MCP servers |
+| Practices | Medallion / lakehouse and dimensional modeling, data quality checks and reconciliation, CI/CD, Git Flow, Scrum, secure coding (OWASP) |
 
 ## Featured projects
 
