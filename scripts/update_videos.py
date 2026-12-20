@@ -10,6 +10,8 @@ import argparse
 import html
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -23,10 +25,23 @@ VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 HASHTAG = re.compile(r"\s*#\w+")
 
 
-def fetch_feed(url: str = FEED_URL) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": "profile-readme-updater"})
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return response.read()
+def fetch_feed(url: str = FEED_URL, attempts: int = 4, backoff: float = 10.0) -> bytes | None:
+    """Fetch the feed, retrying transient errors. YouTube's feed often answers 5xx to CI runners."""
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (profile-readme-updater)"})
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code < 500 and error.code != 429:
+                raise
+            reason = f"HTTP {error.code}"
+        except (urllib.error.URLError, TimeoutError) as error:
+            reason = str(error)
+        print(f"Attempt {attempt}/{attempts} failed: {reason}")
+        if attempt < attempts:
+            time.sleep(backoff * attempt)
+    return None
 
 
 def parse_videos(feed: bytes, count: int) -> list[tuple[str, str, str]]:
@@ -72,7 +87,12 @@ def main() -> int:
     parser.add_argument("--count", type=int, default=3)
     args = parser.parse_args()
 
-    videos = parse_videos(fetch_feed(), args.count)
+    feed = fetch_feed()
+    if feed is None:
+        # Keep the current list; the next scheduled run will try again.
+        print("::warning::YouTube feed unavailable; README left unchanged.")
+        return 0
+    videos = parse_videos(feed, args.count)
     if not videos:
         print("Feed returned no videos; README left unchanged.")
         return 0
