@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Edgar Benedetto, data engineer and backend developer</title>
+  <desc id="desc">Lakehouse pipelines and APIs. Records flow from S3, SQL and APIs through bronze, silver and gold layers into Power BI and APIs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E2230"/>
+      <stop offset="1" stop-color="#15334A"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D49A62"/>
+      <stop offset="1" stop-color="#9A6234"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE3E9"/>
+      <stop offset="1" stop-color="#97A5B1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0D27A"/>
+      <stop offset="1" stop-color="#BE9431"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .name { font-size: 58px; font-weight: 700; letter-spacing: -1px; fill: #F3F6F8; }
+    .role { font-size: 25px; font-weight: 600; fill: #E2C063; }
+    .line { font-size: 20px; font-weight: 400; fill: #A9BAC7; }
+    .src { font-size: 16px; font-weight: 500; fill: #A9BAC7; }
+    .layer { font-size: 17px; font-weight: 700; }
+    .sink { font-size: 16px; font-weight: 600; fill: #E8EDF1; }
+    .wire { fill: none; stroke: #4D6F86; stroke-width: 2; }
+    @media (prefers-reduced-motion: reduce) { .records { display: none; } }
+  </style>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="17.5" fill="none" stroke="#2C4B60"/>
+
+  <g class="sans">
+    <text x="64" y="128" class="name">Edgar Benedetto</text>
+    <text x="66" y="172" class="role">Data engineer and backend developer</text>
+    <text x="66" y="216" class="line">Lakehouse pipelines and backend APIs that take raw</text>
+    <text x="66" y="244" class="line">sources to the gold tables behind every report.</text>
+  </g>
+
+  <!-- Sources -->
+  <g class="sans src">
+    <text x="752" y="105" text-anchor="end">S3</text>
+    <text x="752" y="165" text-anchor="end">SQL</text>
+    <text x="752" y="225" text-anchor="end">APIs</text>
+  </g>
+  <path class="wire" d="M764 100 C792 100 788 160 812 160"/>
+  <path class="wire" d="M764 160 H812"/>
+  <path class="wire" d="M764 220 C792 220 788 160 812 160"/>
+  <path class="wire" d="M916 160 H952 M1056 160 H1092"/>
+  <path class="wire" d="M1144 180 V214"/>
+
+  <!-- Records in flight: drawn before the layers so they pass behind them -->
+  <g class="records" fill="#F3F6F8">
+    <circle r="4.5" opacity="0">
+      <animateMotion dur="4.8s" begin="0s" repeatCount="indefinite" path="M764 100 C792 100 788 160 812 160 H1144 V214"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4.5" opacity="0">
+      <animateMotion dur="4.8s" begin="1.6s" repeatCount="indefinite" path="M764 160 H1144 V214"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4.5" opacity="0">
+      <animateMotion dur="4.8s" begin="3.2s" repeatCount="indefinite" path="M764 220 C792 220 788 160 812 160 H1144 V214"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.9;1" dur="4.8s" begin="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Medallion layers -->
+  <g class="sans layer" text-anchor="middle">
+    <rect x="812" y="140" width="104" height="40" rx="20" fill="url(#bronze)"/>
+    <text x="864" y="166" fill="#2A1708">Bronze</text>
+    <rect x="952" y="140" width="104" height="40" rx="20" fill="url(#silver)"/>
+    <text x="1004" y="166" fill="#18232C">Silver</text>
+    <rect x="1092" y="140" width="104" height="40" rx="20" fill="url(#gold)"/>
+    <text x="1144" y="166" fill="#2B2005">Gold</text>
+  </g>
+  <text x="1144" y="240" text-anchor="middle" class="sans sink">Power BI and APIs</text>
+</svg>
