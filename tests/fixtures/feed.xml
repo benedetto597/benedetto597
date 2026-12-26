@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fictitious sample of the YouTube channel feed, used by tests/test_update_videos.py. -->
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns="http://www.w3.org/2005/Atom">
+  <title>Canal de ejemplo</title>
+  <entry>
+    <yt:videoId>fakeVideo01</yt:videoId>
+    <title>Qué es una API #shorts #backend</title>
+    <link rel="alternate" href="https://www.youtube.com/shorts/fakeVideo01"/>
+  </entry>
+  <entry>
+    <yt:videoId>no-valido</yt:videoId>
+    <title>Entrada con id inválido</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=no-valido"/>
+  </entry>
+  <entry>
+    <yt:videoId>fakeVideo02</yt:videoId>
+    <title>"SELECT *" &amp; &lt;b&gt; no es 'magia' | [C#10](x) `_ok_`</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=fakeVideo02"/>
+  </entry>
+  <entry>
+    <yt:videoId>fakeVideo03</yt:videoId>
+    <title>#shorts</title>
+    <link rel="alternate" href="https://www.youtube.com/shorts/fakeVideo03"/>
+  </entry>
+  <entry>
+    <yt:videoId>fakeVideo04</yt:videoId>
+    <title>Cuarto video, fuera del límite</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=fakeVideo04"/>
+  </entry>
+</feed>

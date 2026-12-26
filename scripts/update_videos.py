@@ -22,7 +22,7 @@ README = Path(__file__).resolve().parents[1] / "README.md"
 START, END = "<!-- BSCODE:START -->", "<!-- BSCODE:END -->"
 NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
-HASHTAG = re.compile(r"\s*#\w+")
+HASHTAG = re.compile(r"\s*(?<!\w)(?:#\w+)+")  # "#" glued to a word, as in "C#10", is not a hashtag
 
 
 def fetch_feed(url: str = FEED_URL, attempts: int = 4, backoff: float = 10.0) -> bytes | None:
