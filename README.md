@@ -160,7 +160,7 @@ S3 (Parquet) → Airflow → Fabric medallion (bronze → silver → gold, per c
 [BSCode](https://www.youtube.com/@bscodedev) is my YouTube channel: short animated explainers on data, backend, algorithms and AI, in Spanish. Latest uploads:
 
 <!-- BSCODE:START -->
-<a href="https://www.youtube.com/shorts/Q34cLa7zG-0" title="Skill vs agente: la diferencia clara"><img src="https://i.ytimg.com/vi/Q34cLa7zG-0/mqdefault.jpg" width="32%" alt="Skill vs agente: la diferencia clara"></a>
-<a href="https://www.youtube.com/shorts/rZG-cb11bCo" title="Por qué la tarjeta gráfica es tan importante"><img src="https://i.ytimg.com/vi/rZG-cb11bCo/mqdefault.jpg" width="32%" alt="Por qué la tarjeta gráfica es tan importante"></a>
-<a href="https://www.youtube.com/shorts/EN6UQS3OkvU" title="Cómo funciona un algoritmo, con un ejemplo"><img src="https://i.ytimg.com/vi/EN6UQS3OkvU/mqdefault.jpg" width="32%" alt="Cómo funciona un algoritmo, con un ejemplo"></a>
+<a href="https://www.youtube.com/shorts/r7e7QCK0n5Y" title="¿Cómo funciona la IA gratis? Pesos abiertos en GitHub en 60 s"><img src="https://i.ytimg.com/vi/r7e7QCK0n5Y/mqdefault.jpg" width="32%" alt="¿Cómo funciona la IA gratis? Pesos abiertos en GitHub en 60 s"></a>
+<a href="https://www.youtube.com/shorts/jP3mUsLCAw8" title="RAG o GraphRAG: cuál usar con tus datos"><img src="https://i.ytimg.com/vi/jP3mUsLCAw8/mqdefault.jpg" width="32%" alt="RAG o GraphRAG: cuál usar con tus datos"></a>
+<a href="https://www.youtube.com/shorts/4b1crZBr3Sk" title="¿Cómo funciona la inteligencia artificial? Explicado en 60 segundos"><img src="https://i.ytimg.com/vi/4b1crZBr3Sk/mqdefault.jpg" width="32%" alt="¿Cómo funciona la inteligencia artificial? Explicado en 60 segundos"></a>
 <!-- BSCODE:END -->
